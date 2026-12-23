@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "science_1col",
+    "style": "science",
+    "preset": "1col",
+    "description": "Science 单栏标准图 (3.50 x 2.80 in, Arial 7.5/7 pt, 四面细框朝内刻度)",
+    "otpu_path": "templates/science_1col.otpu",
+    "thumbnail_path": "templates/science_1col.png",
+    "panels": 1,
+    "page_size_in": [
+      3.5,
+      2.8
+    ],
+    "exists": true
+  },
+  {
+    "slug": "science_compact",
+    "style": "science",
+    "preset": "compact",
+    "description": "Science 三栏紧凑子图 (2.30 x 1.92 in, Arial 7.5/7 pt)",
+    "otpu_path": "templates/science_compact.otpu",
+    "thumbnail_path": "templates/science_compact.png",
+    "panels": 1,
+    "page_size_in": [
+      2.3,
+      1.92
+    ],
+    "exists": true
+  },
+  {
+    "slug": "science_1x2",
+    "style": "science",
+    "preset": "1x2",
+    "description": "Science 双联并排图 (4.75 x 2.20 in, 框内粗体大写 A/B)",
+    "otpu_path": "templates/science_1x2.otpu",
+    "thumbnail_path": "templates/science_1x2.png",
+    "panels": 2,
+    "page_size_in": [
+      4.75,
+      2.2
+    ],
+    "exists": true
+  },
+  {
+    "slug": "science_2x2",
+    "style": "science",
+    "preset": "2x2",
+    "description": "Science 双栏 2x2 四联图 (4.75 x 4.00 in, 框内粗体大写 A/B/C/D)",
+    "otpu_path": "templates/science_2x2.otpu",
+    "thumbnail_path": "templates/science_2x2.png",
+    "panels": 4,
+    "page_size_in": [
+      4.75,
+      4.0
+    ],
+    "exists": true
+  },
+  {
+    "slug": "nature_1col",
+    "style": "nature",
+    "preset": "1col",
+    "description": "Nature 单栏标准图 (89 mm, Arial 7/6 pt, 开放 L 框朝外刻度)",
+    "otpu_path": "templates/nature_1col.otpu",
+    "thumbnail_path": "templates/nature_1col.png",
+    "panels": 1,
+    "page_size_in": [
+      3.504,
+      2.75
+    ],
+    "exists": true
+  },
+  {
+    "slug": "nature_1x2",
+    "style": "nature",
+    "preset": "1x2",
+    "description": "Nature 双栏并排图 (183 mm, 开放 L 框, 框外粗体小写 a/b)",
+    "otpu_path": "templates/nature_1x2.otpu",
+    "thumbnail_path": "templates/nature_1x2.png",
+    "panels": 2,
+    "page_size_in": [
+      7.205,
+      2.85
+    ],
+    "exists": true
+  },
+  {
+    "slug": "nature_2x2",
+    "style": "nature",
+    "preset": "2x2",
+    "description": "Nature 双栏 2x2 四联图 (183 mm, 开放 L 框, 框外粗体小写 a/b/c/d)",
+    "otpu_path": "templates/nature_2x2.otpu",
+    "thumbnail_path": "templates/nature_2x2.png",
+    "panels": 4,
+    "page_size_in": [
+      7.205,
+      5.2
+    ],
+    "exists": true
+  },
+  {
+    "slug": "acs_1col",
+    "style": "acs",
+    "preset": "1col",
+    "description": "ACS (JACS/Nano Lett.) 单栏标准图 (82.5 mm, 四面 0.75 pt 框朝内刻度)",
+    "otpu_path": "templates/acs_1col.otpu",
+    "thumbnail_path": "templates/acs_1col.png",
+    "panels": 1,
+    "page_size_in": [
+      3.25,
+      2.65
+    ],
+    "exists": true
+  },
+  {
+    "slug": "wiley_1col",
+    "style": "wiley",
+    "preset": "1col",
+    "description": "Wiley (Adv. Mater./Angew.) 单栏标准图 (85 mm, 四面 0.75 pt 框朝内刻度)",
+    "otpu_path": "templates/wiley_1col.otpu",
+    "thumbnail_path": "templates/wiley_1col.png",
+    "panels": 1,
+    "page_size_in": [
+      3.346,
+      2.7
+    ],
+    "exists": true
+  },
+  {
+    "slug": "elsevier_1col",
+    "style": "elsevier",
+    "preset": "1col",
+    "description": "Elsevier (Acta Mater.) 单栏标准图 (90 mm, 四面朝内刻度)",
+    "otpu_path": "templates/elsevier_1col.otpu",
+    "thumbnail_path": "templates/elsevier_1col.png",
+    "panels": 1,
+    "page_size_in": [
+      3.543,
+      2.8
+    ],
+    "exists": true
+  },
+  {
+    "slug": "ppt_1col",
+    "style": "ppt",
+    "preset": "1col",
+    "description": "PPT 汇报高对比单图 (4.61 x 3.96 in, Arial 16/13.5 pt)",
+    "otpu_path": "templates/ppt_1col.otpu",
+    "thumbnail_path": "templates/ppt_1col.png",
+    "panels": 1,
+    "page_size_in": [
+      4.61,
+      3.96
+    ],
+    "exists": true
+  }
+]

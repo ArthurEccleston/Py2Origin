@@ -1,0 +1,41 @@
+{
+  "name": "Science_XRD_Demo",
+  "panels": [
+    {
+      "xlabel": "2θ (degree)",
+      "ylabel": "Intensity (a.u.)",
+      "xlim": [35, 85],
+      "ylim": [0, 115],
+      "x_inc": 10,
+      "y_inc": 20,
+      "series": [
+        {
+          "kind": "line",
+          "label": "GSD-113 Cu",
+          "x": [35, 42.5, 43.3, 44.1, 49.8, 50.4, 51.0, 73.5, 74.1, 74.7, 85],
+          "y": [4, 5, 100, 5, 4, 18, 4, 4, 48, 4, 4],
+          "auto_color": true,
+          "use_style_widths": true
+        },
+        {
+          "kind": "line",
+          "label": "NG Cu",
+          "x": [35, 42.5, 43.3, 44.1, 49.8, 50.4, 51.0, 73.5, 74.1, 74.7, 85],
+          "y": [2, 3, 62, 3, 2, 31, 2, 2, 16, 2, 2],
+          "auto_color": true,
+          "use_style_widths": true
+        }
+      ],
+      "legend": {
+        "show": true,
+        "x_frac": 0.58,
+        "y_frac": 0.90
+      },
+      "annotations": [
+        {"text": "(111)", "coords": "data", "x": 41.2, "y": 109, "font_size_pt": 6.5},
+        {"text": "(200)", "coords": "data", "x": 48.3, "y": 40, "font_size_pt": 6.5},
+        {"text": "(220)", "coords": "data", "x": 72.0, "y": 57, "font_size_pt": 6.5}
+      ]
+    }
+  ]
+}

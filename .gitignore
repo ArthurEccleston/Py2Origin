@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+outputs/
+config.local.json
+origin_kit.cmd
+run_mcp.cmd
+SKILL.md
+mcp_config_snippet.json
+templates/_build_*.opju
+.venv/

@@ -1,0 +1,397 @@
+{
+  "default_style": "science",
+  "font_family": "Arial",
+  "export_dpi": 600,
+  "preview_dpi": 300,
+  "keep_origin_open": true,
+  "styles": {
+    "science": {
+      "description": "Science 期刊标准风格（提取自 Science 2026, 10.1126/science.aed7758 正刊与附图）",
+      "font": "Arial",
+      "axis_color": "#231F20",
+      "frame_closed": true,
+      "frame_thickness_pt": 0.6,
+      "tick_direction": "in",
+      "opposite_ticks": false,
+      "minor_ticks": 1,
+      "major_tick_length_pt": 4.0,
+      "minor_tick_length_pt": 2.2,
+      "title_size_pt": 7.5,
+      "title_bold": false,
+      "tick_label_size_pt": 7.0,
+      "tick_label_bold": false,
+      "legend_size_pt": 6.5,
+      "legend_frame": false,
+      "panel_label_size_pt": 9.0,
+      "panel_label_bold": true,
+      "panel_label_case": "upper",
+      "panel_label_parens": false,
+      "panel_label_inside": true,
+      "panel_label_pos": [0.04, 0.94],
+      "line_width_pt": 1.0,
+      "symbol_size_pt": 4.5,
+      "symbol_edge_color": "#231F20",
+      "symbol_edge_thickness_pct": 8,
+      "bar_gap_pct": 45,
+      "bar_edge_color": "#231F20",
+      "errorbar_width_pt": 0.6,
+      "palette": [
+        "#CB0505",
+        "#00559C",
+        "#231F20",
+        "#EA644B",
+        "#4FBDFF",
+        "#7F7F7F",
+        "#8E44AD",
+        "#2E8B57"
+      ],
+      "presets": {
+        "1col": {
+          "page_width_in": 3.50,
+          "page_height_in": 2.80,
+          "layer_box_pct": [17.5, 6.0, 77.5, 76.5]
+        },
+        "compact": {
+          "page_width_in": 2.30,
+          "page_height_in": 1.92,
+          "layer_box_pct": [21.0, 7.0, 73.5, 74.0]
+        },
+        "2x2": {
+          "page_width_in": 4.75,
+          "page_height_in": 4.00,
+          "grid": [2, 2],
+          "margins_pct": [11.0, 4.0, 3.0, 10.0],
+          "gaps_pct": [11.5, 13.0]
+        },
+        "1x2": {
+          "page_width_in": 4.75,
+          "page_height_in": 2.20,
+          "grid": [1, 2],
+          "margins_pct": [11.0, 6.0, 3.0, 18.0],
+          "gaps_pct": [12.0, 0.0]
+        },
+        "1x3": {
+          "page_width_in": 7.09,
+          "page_height_in": 2.25,
+          "grid": [1, 3],
+          "margins_pct": [8.0, 6.0, 2.5, 18.0],
+          "gaps_pct": [8.5, 0.0]
+        }
+      }
+    },
+    "nature": {
+      "description": "Nature / Nature Materials / Nature Communications 国际顶刊标准（89/120/183 mm 栏宽、开放 L 框、朝外刻度、框外小写粗体 a/b/c）",
+      "font": "Arial",
+      "axis_color": "#000000",
+      "frame_closed": false,
+      "frame_thickness_pt": 0.5,
+      "tick_direction": "out",
+      "opposite_ticks": false,
+      "minor_ticks": 0,
+      "major_tick_length_pt": 3.5,
+      "minor_tick_length_pt": 2.0,
+      "title_size_pt": 7.0,
+      "title_bold": false,
+      "tick_label_size_pt": 6.0,
+      "tick_label_bold": false,
+      "legend_size_pt": 6.0,
+      "legend_frame": false,
+      "panel_label_size_pt": 8.0,
+      "panel_label_bold": true,
+      "panel_label_case": "lower",
+      "panel_label_parens": false,
+      "panel_label_inside": false,
+      "panel_label_pos": [-0.19, 1.07],
+      "line_width_pt": 1.0,
+      "symbol_size_pt": 4.0,
+      "symbol_edge_color": "#000000",
+      "symbol_edge_thickness_pct": 8,
+      "bar_gap_pct": 45,
+      "bar_edge_color": "#000000",
+      "errorbar_width_pt": 0.5,
+      "palette": [
+        "#E64B35",
+        "#4DBBD5",
+        "#00A087",
+        "#3C5488",
+        "#F39B7F",
+        "#8491B4",
+        "#91D1C2",
+        "#DC0000"
+      ],
+      "presets": {
+        "1col": {
+          "page_width_in": 3.504,
+          "page_height_in": 2.75,
+          "layer_box_pct": [21.5, 9.0, 74.0, 73.5]
+        },
+        "1.5col": {
+          "page_width_in": 4.724,
+          "page_height_in": 3.20,
+          "layer_box_pct": [17.5, 8.5, 78.0, 75.5]
+        },
+        "1x2": {
+          "page_width_in": 7.205,
+          "page_height_in": 2.85,
+          "grid": [1, 2],
+          "margins_pct": [10.5, 9.5, 3.0, 17.5],
+          "gaps_pct": [13.5, 0.0]
+        },
+        "2x2": {
+          "page_width_in": 7.205,
+          "page_height_in": 5.20,
+          "grid": [2, 2],
+          "margins_pct": [10.5, 6.5, 3.0, 10.0],
+          "gaps_pct": [13.5, 14.5]
+        }
+      }
+    },
+    "acs": {
+      "description": "ACS (JACS / Nano Letters / ACS Nano) 国际顶刊标准（82.5/177.8 mm 栏宽、四面封闭 0.75 pt 框、朝内刻度、框内粗体 (a)/(b)）",
+      "font": "Arial",
+      "axis_color": "#000000",
+      "frame_closed": true,
+      "frame_thickness_pt": 0.75,
+      "tick_direction": "in",
+      "opposite_ticks": false,
+      "minor_ticks": 1,
+      "major_tick_length_pt": 4.0,
+      "minor_tick_length_pt": 2.2,
+      "title_size_pt": 8.0,
+      "title_bold": false,
+      "tick_label_size_pt": 7.0,
+      "tick_label_bold": false,
+      "legend_size_pt": 6.5,
+      "legend_frame": false,
+      "panel_label_size_pt": 9.0,
+      "panel_label_bold": true,
+      "panel_label_case": "lower",
+      "panel_label_parens": true,
+      "panel_label_inside": true,
+      "panel_label_pos": [0.04, 0.94],
+      "line_width_pt": 1.2,
+      "symbol_size_pt": 4.5,
+      "symbol_edge_color": "#000000",
+      "symbol_edge_thickness_pct": 8,
+      "bar_gap_pct": 45,
+      "bar_edge_color": "#000000",
+      "errorbar_width_pt": 0.75,
+      "palette": [
+        "#D62728",
+        "#1F77B4",
+        "#2CA02C",
+        "#FF7F0E",
+        "#9467BD",
+        "#8C564B",
+        "#17BECF",
+        "#231F20"
+      ],
+      "presets": {
+        "1col": {
+          "page_width_in": 3.25,
+          "page_height_in": 2.65,
+          "layer_box_pct": [20.0, 6.0, 75.5, 76.0]
+        },
+        "1x2": {
+          "page_width_in": 7.00,
+          "page_height_in": 2.75,
+          "grid": [1, 2],
+          "margins_pct": [9.5, 6.0, 2.5, 17.5],
+          "gaps_pct": [10.5, 0.0]
+        },
+        "2x2": {
+          "page_width_in": 7.00,
+          "page_height_in": 5.10,
+          "grid": [2, 2],
+          "margins_pct": [9.5, 4.0, 2.5, 10.0],
+          "gaps_pct": [10.5, 12.5]
+        }
+      }
+    },
+    "wiley": {
+      "description": "Wiley (Adv. Mater. / Adv. Funct. Mater. / Angew. Chem.) 国际顶刊标准（85/175 mm 栏宽、四面封闭 0.75 pt 框、朝内刻度、框外粗体 (a)/(b)）",
+      "font": "Arial",
+      "axis_color": "#1A1A1A",
+      "frame_closed": true,
+      "frame_thickness_pt": 0.75,
+      "tick_direction": "in",
+      "opposite_ticks": false,
+      "minor_ticks": 1,
+      "major_tick_length_pt": 4.0,
+      "minor_tick_length_pt": 2.2,
+      "title_size_pt": 8.0,
+      "title_bold": false,
+      "tick_label_size_pt": 7.0,
+      "tick_label_bold": false,
+      "legend_size_pt": 6.5,
+      "legend_frame": false,
+      "panel_label_size_pt": 9.0,
+      "panel_label_bold": true,
+      "panel_label_case": "lower",
+      "panel_label_parens": true,
+      "panel_label_inside": false,
+      "panel_label_pos": [-0.19, 1.07],
+      "line_width_pt": 1.2,
+      "symbol_size_pt": 4.5,
+      "symbol_edge_color": "#1A1A1A",
+      "symbol_edge_thickness_pct": 8,
+      "bar_gap_pct": 45,
+      "bar_edge_color": "#1A1A1A",
+      "errorbar_width_pt": 0.75,
+      "palette": [
+        "#0072B2",
+        "#D55E00",
+        "#009E73",
+        "#CC79A7",
+        "#E69F00",
+        "#56B4E9",
+        "#222222",
+        "#6A3D9A"
+      ],
+      "presets": {
+        "1col": {
+          "page_width_in": 3.346,
+          "page_height_in": 2.70,
+          "layer_box_pct": [22.0, 9.0, 73.5, 73.5]
+        },
+        "1x2": {
+          "page_width_in": 6.890,
+          "page_height_in": 2.75,
+          "grid": [1, 2],
+          "margins_pct": [11.0, 9.5, 3.0, 17.5],
+          "gaps_pct": [14.0, 0.0]
+        },
+        "2x2": {
+          "page_width_in": 6.890,
+          "page_height_in": 5.05,
+          "grid": [2, 2],
+          "margins_pct": [11.0, 6.5, 3.0, 10.0],
+          "gaps_pct": [14.0, 14.5]
+        }
+      }
+    },
+    "elsevier": {
+      "description": "Elsevier (Acta Materialia / Scripta Materialia / Materials Today) 国际顶刊标准（90/140/190 mm 栏宽、四面朝内刻度、框内粗体 (a)/(b)）",
+      "font": "Arial",
+      "axis_color": "#000000",
+      "frame_closed": true,
+      "frame_thickness_pt": 0.65,
+      "tick_direction": "in",
+      "opposite_ticks": true,
+      "minor_ticks": 1,
+      "major_tick_length_pt": 4.0,
+      "minor_tick_length_pt": 2.2,
+      "title_size_pt": 8.0,
+      "title_bold": false,
+      "tick_label_size_pt": 7.0,
+      "tick_label_bold": false,
+      "legend_size_pt": 6.5,
+      "legend_frame": false,
+      "panel_label_size_pt": 9.0,
+      "panel_label_bold": true,
+      "panel_label_case": "lower",
+      "panel_label_parens": true,
+      "panel_label_inside": true,
+      "panel_label_pos": [0.04, 0.94],
+      "line_width_pt": 1.1,
+      "symbol_size_pt": 4.5,
+      "symbol_edge_color": "#000000",
+      "symbol_edge_thickness_pct": 8,
+      "bar_gap_pct": 45,
+      "bar_edge_color": "#000000",
+      "errorbar_width_pt": 0.65,
+      "palette": [
+        "#1B1B1B",
+        "#C0392B",
+        "#1F618D",
+        "#1E8449",
+        "#B7950B",
+        "#6C3483",
+        "#D35400",
+        "#7F8C8D"
+      ],
+      "presets": {
+        "1col": {
+          "page_width_in": 3.543,
+          "page_height_in": 2.80,
+          "layer_box_pct": [19.0, 6.0, 76.5, 76.0]
+        },
+        "1.5col": {
+          "page_width_in": 5.512,
+          "page_height_in": 3.40,
+          "layer_box_pct": [15.5, 6.0, 80.5, 77.5]
+        },
+        "1x2": {
+          "page_width_in": 7.480,
+          "page_height_in": 2.90,
+          "grid": [1, 2],
+          "margins_pct": [9.5, 6.0, 2.5, 17.5],
+          "gaps_pct": [10.0, 0.0]
+        },
+        "2x2": {
+          "page_width_in": 7.480,
+          "page_height_in": 5.30,
+          "grid": [2, 2],
+          "margins_pct": [9.5, 4.0, 2.5, 10.0],
+          "gaps_pct": [10.0, 12.5]
+        }
+      }
+    },
+    "ppt": {
+      "description": "学术汇报 PPT 高对比大字号风格（4.61 x 3.96 in，插入不缩放不发糊）",
+      "font": "Arial",
+      "axis_color": "#111111",
+      "frame_closed": true,
+      "frame_thickness_pt": 1.0,
+      "tick_direction": "in",
+      "opposite_ticks": false,
+      "minor_ticks": 0,
+      "major_tick_length_pt": 5.0,
+      "minor_tick_length_pt": 2.5,
+      "title_size_pt": 16.0,
+      "title_bold": false,
+      "tick_label_size_pt": 13.5,
+      "tick_label_bold": false,
+      "legend_size_pt": 11.0,
+      "legend_frame": false,
+      "panel_label_size_pt": 18.0,
+      "panel_label_bold": true,
+      "panel_label_case": "upper",
+      "panel_label_parens": false,
+      "panel_label_inside": true,
+      "panel_label_pos": [0.04, 0.94],
+      "line_width_pt": 1.5,
+      "symbol_size_pt": 8.0,
+      "symbol_edge_color": "#000000",
+      "symbol_edge_thickness_pct": 7,
+      "bar_gap_pct": 45,
+      "bar_edge_color": "#111111",
+      "errorbar_width_pt": 1.0,
+      "palette": [
+        "#E31A1C",
+        "#1F78B4",
+        "#222222",
+        "#FF7F00",
+        "#6A3D9A",
+        "#33A02C",
+        "#6CC5E8",
+        "#7F7F7F"
+      ],
+      "presets": {
+        "1col": {
+          "page_width_in": 4.61,
+          "page_height_in": 3.96,
+          "layer_box_pct": [20.5, 5.0, 75.5, 78.5]
+        }
+      }
+    }
+  },
+  "user_rules": [
+    "默认输出同名的 .opju（可双击继续编辑）+ 高清 .png",
+    "绝不使用 add_plot('c') 画柱状图，一律使用宽表 + plotxy 类型码 203（分组柱）或 213（堆叠柱）",
+    "禁止写 layer.x2.showLabels=0 或 layer.x2.majorTicks=0（会连带清空四条轴的刻度数字）",
+    "LabTalk 的 set <plot> -flag 每次调用只传一个选项，绝不合并多个 -flag",
+    "所有字号设置后按 0.5 pt 量化步进读回核验，导出前必执行 doc -uw"
+  ],
+  "learned_properties": {}
+}
