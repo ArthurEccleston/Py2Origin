@@ -1,8 +1,34 @@
+<p align="center">
+  <img src="assets/cover.png" alt="Py2Origin — 1:1 Matplotlib to Origin Compiler" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ArthurEccleston/Py2Origin/releases/tag/v1.2.1"><img src="https://img.shields.io/badge/release-v1.2.1-38BDF8?style=flat-square" alt="Release v1.2.1" /></a>
+  <img src="https://img.shields.io/badge/Origin-2020--2026-F97316?style=flat-square" alt="Origin 2020-2026" />
+  <img src="https://img.shields.io/badge/Python-3.10+-22C55E?style=flat-square" alt="Python 3.10+" />
+  <img src="https://img.shields.io/badge/MCP-11%20Tools%20%C2%B7%20Zero--Dep-8B5CF6?style=flat-square" alt="Zero-Dep MCP" />
+  <img src="https://img.shields.io/badge/Journals-Science%20%7C%20Nature%20%7C%20ACS%20%7C%20Wiley%20%7C%20Elsevier-0F172A?style=flat-square" alt="International Journals" />
+</p>
+
 # Py2Origin (v1.2.1)
 
 > **跨电脑一键安装**：把仓库或 [GitHub Release 便携压缩包](https://github.com/ArthurEccleston/Py2Origin/releases) 发给另一台电脑的 AI Agent，让它直接阅读并执行根目录的 [`AGENT_INSTALL.md`](AGENT_INSTALL.md) 即可全自动完成环境配置、依赖安装、Skill/MCP 挂载、`doctor` 体检与冒烟验收。
 
 **Py2Origin** 把任意 Matplotlib 画图代码或文字描述 **1:1 转成可编辑的 Origin (`.opju`) 工程 + 高清出版级图片**，内置 **5 大国际顶刊样式包（Science / Nature / ACS / Wiley / Elsevier）+ PPT**、常驻秒级会话、跨版本 `doctor` 体检与 **Origin 2025b 切换入口**，零第三方 MCP 依赖，接上任何 AI（Antigravity / Claude CLI / Cursor / Codex）即可稳定工作。
+
+---
+
+## 实测效果展示（Visual Showcase）
+
+### 1. 1:1 像素级编译 + 5 维差异热力图自检
+支持包络置信带（`fill_between`）、双色双 Y 轴（`twinx`）及跨层合并图例、局部放大嵌图与引线（`inset_axes`）、连续直方图 + 拟合曲线、LaTeX 公式富文本转译与图例碰撞自动避让：
+
+![Py2Origin 1:1 Reference vs Origin vs Diff Heatmap](assets/showcase_v11_compare.png)
+
+### 2. 国际顶刊一键换刊（同一份数据 → 4 套出版规范）
+自动应用精确栏宽、边框开闭、刻度朝向、色板与子图编号位置（如 *Nature* 开放 L 框 + 朝外刻度 + 框外小写 `a–d`，*Elsevier* 四面朝内主次刻度）：
+
+![Py2Origin International Journal Showcase](assets/showcase_journals.png)
 
 ---
 
